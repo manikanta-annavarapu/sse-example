@@ -18,6 +18,11 @@ Built with React, Vite, and TypeScript to connect to the stream, render dynamic 
 - 📄 **[Frontend Architecture & Listeners Guide](file:///Users/maniamanlo/Documents/GitHubRepos/sse-example/frontend/docs/README.md)**: Explains React state handling, `EventSource` event listeners, and deletion sync.
 - 📄 **[Frontend Setup & Run Guide](file:///Users/maniamanlo/Documents/GitHubRepos/sse-example/frontend/docs/setup.md)**: Details Node.js/npm requirements, package installation, and development servers.
 
+### 3. AI Agent Persona Configurations (`/.github/agents`)
+Context and instruction files designed for future AI agents working on this codebase.
+- 🤖 **[Backend Agent Guide](file:///Users/maniamanlo/Documents/GitHubRepos/sse-example/.github/agents/backend.agent.md)**: Outlines compiler tools, architecture references, and SSE streaming patterns.
+- 🤖 **[Frontend Agent Guide](file:///Users/maniamanlo/Documents/GitHubRepos/sse-example/.github/agents/frontend.agent.md)**: Outlines React hooks, EventSource event listeners, and styling constraints.
+
 ---
 
 ## ⚡ Quick Start: Running the Project
