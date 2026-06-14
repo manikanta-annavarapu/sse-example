@@ -1,0 +1,47 @@
+# ==========================================
+# React / Node.js (Frontend)
+# ==========================================
+# Dependencies
+frontend/node_modules/
+
+# Production builds
+frontend/dist/
+
+# Local env files
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# .NET / ASP.NET Core (Backend)
+# ==========================================
+# Compilation output
+backend/bin/
+backend/obj/
+
+# User-specific files
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio / Rider / VS Code cache files
+.vs/
+.idea/
+.vscode/
+
+# User Secrets
+backend/Properties/launchSettings.json.user
+
+# ==========================================
+# OS / System (macOS, Windows)
+# ==========================================
+.DS_Store
+Thumbs.db
